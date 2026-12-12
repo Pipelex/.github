@@ -135,7 +135,7 @@ The [Pipelex runtime](https://github.com/Pipelex/pipelex) runs methods from your
 | Repository | Description |
 |:-----------|:------------|
 | [`pipelex-plugins`](https://github.com/Pipelex/pipelex-plugins) | The Pipelex plugin for Claude Code, Codex and Mistral Vibe: skills that build and run methods, a hook that checks every edit, and the Pipelex tools |
-| [`pipelex-mcp`](https://github.com/Pipelex/pipelex-mcp) | The Pipelex MCP, which ChatGPT or Claude adds to run the methods saved in your account |
+| [`pipelex-code-mcp`](https://github.com/Pipelex/pipelex-code-mcp) | The Pipelex tools, the local MCP server the Pipelex plugin gives your coding agent to validate, prepare and run methods (npm: `@pipelex/code-mcp`) |
 | [`pipelex-sdk/method-apps`](https://github.com/Pipelex/pipelex-sdk/tree/main/method-apps) | Template for turning a method into a webapp, with its input form and result view generated from the method |
 | [`pipelex-sdk/js`](https://github.com/Pipelex/pipelex-sdk/tree/main/js) | TypeScript SDK for the Pipelex API (npm: `@pipelex/sdk`) |
 | [`pipelex-sdk/python`](https://github.com/Pipelex/pipelex-sdk/tree/main/python) | Python SDK for the Pipelex API (PyPI: `pipelex-sdk`) |
@@ -185,7 +185,7 @@ The [Pipelex runtime](https://github.com/Pipelex/pipelex) runs methods from your
 
 ## License
 
-The runtime and the servers that run methods — [`pipelex`](https://github.com/Pipelex/pipelex), [`pipelex-api`](https://github.com/Pipelex/pipelex/tree/main/api) and [`pipelex-mcp`](https://github.com/Pipelex/pipelex-mcp) — are source-available under the **Elastic License 2.0** (ELv2). You may embed them in your own products, including services whose features run your methods, and run them for your own team or company; what the license rules out is hosting a service that runs methods for others. The [license page](https://docs.pipelex.com/latest/license/) explains how we read it, with concrete examples. Every version of them released before the switch stays under MIT.
+The runtime and the servers that run methods — [`pipelex`](https://github.com/Pipelex/pipelex), [`pipelex-api`](https://github.com/Pipelex/pipelex/tree/main/api) and [`pipelex-code-mcp`](https://github.com/Pipelex/pipelex-code-mcp) — are source-available under the **Elastic License 2.0** (ELv2). You may embed them in your own products, including services whose features run your methods, and run them for your own team or company; what the license rules out is hosting a service that runs methods for others. The [license page](https://docs.pipelex.com/latest/license/) explains how we read it, with concrete examples. Every version of them released before the switch stays under MIT.
 
 The SDKs, the starter templates, the public method library, the cookbook, the UI libraries, the VS Code extension, the n8n node, `cocode` and the [MTHDS open standard](https://github.com/mthds-ai/mthds) are **MIT licensed**. [`kajson`](https://github.com/Pipelex/kajson) is licensed under **Apache 2.0**. The Pipelex plugin, [`pipelex-plugins`](https://github.com/Pipelex/pipelex-plugins), is source-available under the **Elastic License 2.0**: use and adapt it for your own work, your team's or your company's; what the license rules out is offering it to others as a hosted service, and the code its skills write into your project is yours under MIT-0. Each repository's `LICENSE` file carries its terms.
 
