@@ -84,4 +84,4 @@ Give the file as a URL the Pipelex MCP can reach. In ChatGPT you can attach it t
 
 **Next:** [what Pipelex is](https://go.pipelex.com/product) · [documentation](https://go.pipelex.com/docs) · [your console](https://app.pipelex.com) · [Discord](https://go.pipelex.com/discord)
 
-This repository ships both Pipelex plugins: the Pipelex Code plugin for coding agents, installed above, and the Pipelex plugin, which builds and runs methods through the Pipelex MCP. What the Pipelex Code plugin holds, the other places it runs and how to work on both are below.
+This repository holds the source of both Pipelex plugins: the Pipelex Code plugin for coding agents, and the Pipelex plugin, which builds and runs methods through the Pipelex MCP. Its marketplace lists the Pipelex Code plugin, the one installed above. What the Pipelex Code plugin holds, the other places it runs and how to work on both are below.
