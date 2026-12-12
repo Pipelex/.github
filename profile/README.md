@@ -135,7 +135,7 @@ The [Pipelex runtime](https://github.com/Pipelex/pipelex) runs methods from your
 | Repository | Description |
 |:-----------|:------------|
 | [`pipelex-plugins`](https://github.com/Pipelex/pipelex-plugins) | The Pipelex plugin for Claude Code, Codex and Mistral Vibe: skills that build and run methods, a hook that checks every edit, and the Pipelex tools |
-| [`pipelex-code-mcp`](https://github.com/Pipelex/pipelex-code-mcp) | The Pipelex tools, the local MCP server the Pipelex plugin gives your coding agent to validate, prepare and run methods (npm: `@pipelex/code-mcp`) |
+| [`pipelex-code-mcp`](https://github.com/Pipelex/pipelex-code-mcp) | The local MCP server that gives your coding agent the Pipelex tools, which validate, prepare and run methods (npm: `@pipelex/code-mcp`) |
 | [`pipelex-sdk/method-apps`](https://github.com/Pipelex/pipelex-sdk/tree/main/method-apps) | Template for turning a method into a webapp, with its input form and result view generated from the method |
 | [`pipelex-sdk/js`](https://github.com/Pipelex/pipelex-sdk/tree/main/js) | TypeScript SDK for the Pipelex API (npm: `@pipelex/sdk`) |
 | [`pipelex-sdk/python`](https://github.com/Pipelex/pipelex-sdk/tree/main/python) | Python SDK for the Pipelex API (PyPI: `pipelex-sdk`) |
